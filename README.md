@@ -1,5 +1,7 @@
 # syntropy — self-evolving ecosystem in your terminal
 
+I, Darío Clavijo can only take credit for prompting several LLMs to make this piece of work.
+
 Digital organisms run RISC-V RV32I programs on a shared 2D grid.
 No fitness function. No selection pressure. No objective. Evolution emerges bottom-up.
 
